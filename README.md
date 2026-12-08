@@ -1,6 +1,6 @@
 # Elissandra Santos da Silva
 
-**Suporte a aplicações · QA**
+**Suporte a aplicações · QA · Ciência e Tecnologia (UFMT, em andamento)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-elissandra--silva-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/elissandra-silva-750b9b108)
 [![E-mail](https://img.shields.io/badge/E--mail-elissandra.dev%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:elissandra.dev@gmail.com)
@@ -9,6 +9,8 @@
 Trabalho com suporte a aplicações e qualidade de software. O serviço começa quando o chamado ou o alerta chega: reproduzir o problema, juntar evidência (log, requisição, resultado de consulta SQL), registrar no ticket e acompanhar até a correção ser validada.
 
 Na Codamos fui responsável pelo primeiro atendimento das falhas do Apiário, produto de desenvolvimento com IA. Fazia diagnóstico inicial, coleta de evidência, escalonamento com contexto, POPs e artigos de base de conhecimento. Antes disso, foram três anos e meio na recepção de uma clínica, com atendimento ao público e acompanhamento da migração de sistema.
+
+Estou no 5º semestre do Bacharelado Interdisciplinar em Ciência e Tecnologia da UFMT, na modalidade a distância, com conclusão prevista para dezembro de 2027. O curso tem um Núcleo Dados, e por ele já passei por Introdução à Programação, Banco de Dados, Plataformas e APIs e Inteligência Artificial. Neste semestre entram Ciência de Dados e Pesquisa Operacional. Foi daí que veio o SQL que uso no atendimento, e é para essa área que quero caminhar: dado, pipeline e qualidade de dado.
 
 ---
 
@@ -61,6 +63,14 @@ Na Codamos fui responsável pelo primeiro atendimento das falhas do Apiário, pr
 - OWASP ZAP e boas práticas de segurança
 - Relatório de execução com Mochawesome
 
+### Dados
+
+- SQL: SELECT, JOIN, GROUP BY, HAVING, subconsulta e agregação
+- Modelagem relacional e integridade de dado (Banco de Dados, UFMT)
+- Pipeline de coleta, transformação e carga com Python, pandas e SQLite
+- Docker e GitHub Actions para executar e testar o pipeline
+- Estatística, Cálculo e Pesquisa Operacional na base do curso
+
 **Stack:** JavaScript · PHP · Python · SQL · Cypress · PHPUnit · Jest · Docker · GitHub Actions
 
 ---
@@ -69,6 +79,7 @@ Na Codamos fui responsável pelo primeiro atendimento das falhas do Apiário, pr
 
 | Projeto | O que demonstra |
 | --- | --- |
+| [pipeline-cnpj](https://github.com/Elissdev/pipeline-cnpj) | Pipeline de coleta na CVM e na Brasil API, transformação com pandas, validação, carga em SQLite, testes em CI e relatório de distribuição por setor e estado |
 | [lab-suporte-aplicacoes](https://github.com/Elissdev/lab-suporte-aplicacoes) | Exercícios de SQL, log IIS, HTTP e escrita de runbook, com exemplo preenchido |
 | [bilheteria-api](https://github.com/Elissdev/bilheteria-api) | API Node.js com cobertura de 100%, mocks com Jest e teste de carga e stress |
 | [api-catraca](https://github.com/Elissdev/api-catraca) | Regra de negócio, segurança e teste de estado com Jest e Supertest |
@@ -92,13 +103,32 @@ Atendimento ao público com resolução no mesmo dia. Acompanhamento da migraç�
 **Recreador e Suporte de Supervisão · KidZania Brasil**
 Atendimento a visitante, operação de caixa, resolução de reclamação e treinamento de novos colaboradores.
 
-**Formação:** Bacharelado Interdisciplinar em Ciência e Tecnologia, UFMT (em andamento, conclusão prevista para 2027)
+---
+
+## Formação
+
+**Bacharelado Interdisciplinar em Ciência e Tecnologia · UFMT, modalidade a distância**
+5º semestre, conclusão prevista para dezembro de 2027. Curso de 2.400 horas organizado em núcleos,
+sem TCC e com estágio não obrigatório.
+
+Núcleo Dados, disciplinas concluídas: Introdução à Programação, Banco de Dados, Plataformas e APIs e
+Inteligência Artificial. Em curso: Ciência de Dados, Pesquisa Operacional e Análise de Redes Sociais.
+
+Base quantitativa: Cálculo I, II e III, Álgebra Linear, Cálculo Numérico, Probabilidade e Estatística
+e Matemática Financeira.
+
+---
+
+## Cursos complementares
+
+Quality Assurance: plano de testes e gestão de bugs (Alura, 2024). Equipes ágeis: papéis e cerimônias
+(Alura, 2024). Linux I e II (Alura, 2023). Git e GitHub (Digital Innovation One, 2022).
 
 ---
 
 ## Contato
 
-Disponível para vaga de suporte a aplicações (N1 ou júnior) e de QA, em São Paulo, no modelo presencial, híbrido ou remoto.
+Disponível para vaga de suporte a aplicações (N1 ou júnior) e de QA, em São Paulo, no modelo presencial, híbrido ou remoto, e para estágio em dados e engenharia de dados.
 
 📩 [elissandra.dev@gmail.com](mailto:elissandra.dev@gmail.com)
 💼 [linkedin.com/in/elissandra-silva-750b9b108](https://linkedin.com/in/elissandra-silva-750b9b108)
