@@ -14,6 +14,15 @@ Estou no 5º semestre do Bacharelado Interdisciplinar em Ciência e Tecnologia d
 
 ---
 
+## Destaques
+
+- [pipeline-cnpj](https://github.com/Elissdev/pipeline-cnpj): pipeline de coleta, transformação e carga com Python e pandas, validação, testes em CI e relatório de distribuição de empresas por setor e estado
+- [lab-suporte-aplicacoes](https://github.com/Elissdev/lab-suporte-aplicacoes): oito consultas SQL em base de chamados, análise de log de servidor e runbook de escalonamento
+- [bilheteria-api](https://github.com/Elissdev/bilheteria-api): API Node.js com cobertura de 100%, mocks, teste de carga e ambiente em Docker
+- [api-jogos-fastapi](https://github.com/Elissdev/api-jogos-fastapi): API REST em Python com FastAPI, Swagger e persistência em Cloud Firestore
+
+---
+
 ## O que eu faço
 
 - **Atendimento N1:** triagem, diagnóstico inicial e classificação por impacto e urgência.
